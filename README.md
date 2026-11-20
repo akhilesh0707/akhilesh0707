@@ -11,8 +11,4 @@
   
   
 
-
-
-
-
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=akhilesh0707&show_icons=true&theme=buefy&layout=compact&cache_seconds=1800)](https://github.com/akhilesh0707) <img src="https://profile-counter.glitch.me/akhilesh/count.svg" />
