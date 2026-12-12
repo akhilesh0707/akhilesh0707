@@ -1,7 +1,7 @@
 # 💫 About Me:
 ### Hi there <img src="https://github.com/akhilesh0707/akhilesh0707/blob/master/Hi.gif" width="29px"> I am Akhilesh
 
-🎓 Oracle Certified Java Developer<br>📱 Android App Developer<br>📱 PhoneGap App Developer
+🎓 Oracle Certified Java Developer<br>📱 Principal Android Engineer & Mobile Architect | Multi-Modular Architecture, Jetpack Compose, Kotlin, CI/CD & Performance
 
 
 ## 🌐 Socials:
