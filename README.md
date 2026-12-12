@@ -1,7 +1,10 @@
 # 💫 About Me:
 ### Hi there <img src="https://github.com/akhilesh0707/akhilesh0707/blob/master/Hi.gif" width="29px"> I am Akhilesh
 
-🎓 Oracle Certified Java Developer<br>📱 Principal Android Engineer & Mobile Architect
+Principal Android Engineer & Mobile Architect with 14+ years of experience building scalable, high-performance mobile applications.
+• 🎓 Oracle Certified Java Developer
+• 📱 Specialities: Multi-Modular Android Architecture, Jetpack Compose, Kotlin Coroutines/Flow, Clean Architecture (MVVM/MVI), Gradle Convention Plugins (buildSrc), CI/CD & Static Analysis (Detekt, Spotless, Dokka), App Security & R8 Optimisation.
+• 📍 Open to: Remote / Indore / Bengaluru / Pune (Staff, Principal & Mobile Architect roles)
 
 
 ## 🌐 Socials:
