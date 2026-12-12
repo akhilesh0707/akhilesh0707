@@ -15,9 +15,7 @@
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=akhilesh0707&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ---
-[![](https://komarev.com/ghpvc/?username=akhilesh0707&icon=0&color=0)](https://visitcount.itsvg.in)
-<p align="center"><b>Visitor's Count</b></p>
-<p align="center"><img src="https://komarev.com/ghpvc/?username=akhilesh0707&label=Profile%20Views&color=0e75b6&style=flat"alt="Sahil-me"width="200"/></p>
+<p><img src="https://komarev.com/ghpvc/?username=akhilesh0707&label=Profile%20Views&color=0e75b6&style=flat"alt="akhilesh0707"width="200"/></p>
 
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
