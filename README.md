@@ -3,9 +3,9 @@
 
 Principal Android Engineer & Mobile Architect with 14+ years of experience building scalable, high-performance mobile applications.
 
-🎓 Oracle Certified Java Developer
-📱 Specialities: Multi-Modular Android Architecture, Jetpack Compose, Kotlin Coroutines/Flow, Clean Architecture (MVVM/MVI), Gradle Convention Plugins (buildSrc), CI/CD & Static Analysis (Detekt, Spotless, Dokka), App Security & R8 Optimisation.
-📍 Open to: Remote / Indore / Bengaluru / Pune (Staff, Principal & Mobile Architect roles)
+🎓 Oracle Certified Java Developer <br/>
+📱 Specialities: Multi-Modular Android Architecture, Jetpack Compose, Kotlin Coroutines/Flow, Clean Architecture (MVVM/MVI), Gradle Convention Plugins (buildSrc), CI/CD & Static Analysis (Detekt, Spotless, Dokka), App Security & R8 Optimisation.<br/>
+📍 Open to: Remote / Indore / Bengaluru / Pune (Staff, Principal & Mobile Architect roles) <br/>
 
 
 ## 🌐 Socials:
