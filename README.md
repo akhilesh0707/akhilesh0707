@@ -21,7 +21,7 @@ My focus includes multi-module Android architecture, Kotlin, Jetpack Compose, Co
 
 | Project | What it demonstrates |
 | --- | --- |
-| [MasterArchitecture](https://github.com/akhilesh0707/MasterArchitecture) | An evolving Android architecture template with feature/core modules, Compose, Hilt, product flavors, build conventions, and Spotless/Detekt/Dokka integration. |
+| [MasterArchitecture](https://github.com/akhilesh0707/MasterArchitecture) | An evolving Android architecture template with feature/core modules, Compose, Hilt, product flavours, build conventions, and Spotless/Detekt/Dokka integration. |
 | [Rick-and-Morty](https://github.com/akhilesh0707/Rick-and-Morty) | Android app demonstrating MVVM and Clean Architecture; one of my most visible Kotlin repositories. |
 | [Easy-Note](https://github.com/akhilesh0707/Easy-Note) | Notes app exploring MVVM, Jetpack Compose, and a multi-module Clean Architecture approach. |
 | [MusicPlayer](https://github.com/akhilesh0707/MusicPlayer) | Android music-player demo using MVVM and ExoPlayer. |
