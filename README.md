@@ -50,16 +50,3 @@ My focus includes multi-module Android architecture, Kotlin, Jetpack Compose, Co
 ---
 
 *The projects above are personal/public portfolio work; capabilities and production results from professional roles are best discussed with concrete examples that can be shared publicly.*
-
-
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=akhilesh0707&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=akhilesh0707&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=akhilesh0707&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
----
-<p><img src="https://komarev.com/ghpvc/?username=akhilesh0707&label=Profile%20Views&color=0e75b6&style=flat"alt="akhilesh0707"width="200"/></p>
-
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
